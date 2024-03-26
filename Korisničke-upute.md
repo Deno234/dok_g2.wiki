@@ -1,4 +1,4 @@
-Za pokretanje morate:
+sZa pokretanje morate:
 1. a
 1. b
 1. c
